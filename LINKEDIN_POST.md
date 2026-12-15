@@ -17,7 +17,7 @@ I wanted to build a real full-stack productivity application rather than a stati
 
 Check it out here:
 - **Live App:** [INSERT_VERCEL_LIVE_URL]
-- **GitHub Repo:** [INSERT_GITHUB_REPO_URL]
+- **GitHub Repo:** https://github.com/dharinendra2005/task-23-ship-an-app-with-ai-help
 
 Feedback and suggestions are always welcome!
 

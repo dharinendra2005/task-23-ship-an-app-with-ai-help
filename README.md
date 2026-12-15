@@ -204,8 +204,8 @@ RLS is enabled on `public.tasks` with four explicit policies (`SELECT`, `INSERT`
 
 ```bash
 # 1. Clone the repository
-git clone <your-github-repo-url>
-cd Task_23_Ship_an_App_with_AI_Help
+git clone https://github.com/dharinendra2005/task-23-ship-an-app-with-ai-help.git
+cd task-23-ship-an-app-with-ai-help
 
 # 2. Install dependencies
 npm install
@@ -290,7 +290,7 @@ npm run build
 
 ## 17. GitHub Repository URL
 
-*Pending GitHub remote repository creation — run the GitHub publish commands provided in the final report (target repository name: `task-23-ship-an-app-with-ai-help`), then update this section with the verified URL.*
+[https://github.com/dharinendra2005/task-23-ship-an-app-with-ai-help](https://github.com/dharinendra2005/task-23-ship-an-app-with-ai-help)
 
 ---
 

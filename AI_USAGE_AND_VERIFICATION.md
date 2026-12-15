@@ -14,6 +14,7 @@ All project scaffolding, configuration, SQL schema, frontend components, hooks, 
 - **Application Core**: `src/lib/supabase.ts`, `src/types/task.ts`, `src/types/toast.ts`, `src/utils/taskUtils.ts`, `src/utils/validation.ts`, `src/hooks/useAuth.tsx`, `src/hooks/useTasks.ts`, `src/hooks/useToast.tsx`.
 - **UI Pages & Components**: `LandingPage.tsx`, `LoginPage.tsx`, `RegisterPage.tsx`, `DashboardPage.tsx`, `Sidebar.tsx`, `StatsCards.tsx`, `RecentTasks.tsx`, `TaskFilters.tsx`, `TaskList.tsx`, `TaskCard.tsx`, `TaskFormModal.tsx`, `DeleteConfirmModal.tsx`, `ProtectedRoute.tsx`, `ToastContainer.tsx`, `ConfigBanner.tsx`.
 - **Automated Tests**: `src/tests/setup.ts`, `src/tests/taskUtils.test.ts`, `src/tests/auth.test.tsx`, `src/tests/dashboard.test.tsx`, `src/tests/useTasks.test.ts`.
+- **CI & Verification Logs**: `.github/workflows/ci.yml`, `TEST_RESULTS.md`.
 - **Documentation**: `README.md`, `AI_USAGE_AND_VERIFICATION.md`, `LINKEDIN_POST.md`.
 
 ---
